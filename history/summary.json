@@ -4,11 +4,11 @@
     "url": "https://kyryl.bogach.es",
     "icon": "https://icons.duckduckgo.com/ip3/kyryl.bogach.es.ico",
     "slug": "kyryl-bogach-es",
-    "status": "up",
+    "status": "down",
     "uptime": "99.58%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "98.98%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.95%",
     "time": 732,
     "timeDay": 584,
@@ -18,7 +18,8 @@
     "dailyMinutesDown": {
       "2026-02-07": 24,
       "2026-03-19": 42,
-      "2026-05-05": 194
+      "2026-05-05": 194,
+      "2026-12-29": 15
     }
   },
   {
@@ -55,13 +56,13 @@
     "url": "https://clinicafcsalud.com",
     "icon": "https://icons.duckduckgo.com/ip3/clinicafcsalud.com.ico",
     "slug": "clinicafcsalud-com",
-    "status": "up",
+    "status": "down",
     "uptime": "98.85%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.30%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.39%",
-    "time": 1396,
+    "time": 1397,
     "timeDay": 1453,
     "timeWeek": 2653,
     "timeMonth": 2070,
@@ -70,7 +71,8 @@
       "2026-01-31": 1073,
       "2026-01-30": 1440,
       "2026-01-29": 660,
-      "2026-03-19": 42
+      "2026-03-19": 42,
+      "2026-12-29": 10
     }
   },
   {
@@ -98,35 +100,39 @@
     "url": "https://grazindafranco.com",
     "icon": "https://icons.duckduckgo.com/ip3/grazindafranco.com.ico",
     "slug": "grazindafranco-com",
-    "status": "up",
+    "status": "down",
     "uptime": "99.59%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 1029,
+    "time": 1028,
     "timeDay": 716,
     "timeWeek": 1021,
     "timeMonth": 844,
     "timeYear": 868,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-29": 5
+    }
   },
   {
     "name": "mail.bogach.es",
     "url": "https://mail.bogach.es",
     "icon": "https://icons.duckduckgo.com/ip3/mail.bogach.es.ico",
     "slug": "mail-bogach-es",
-    "status": "up",
+    "status": "down",
     "uptime": "99.61%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 862,
+    "time": 861,
     "timeDay": 1496,
     "timeWeek": 1310,
     "timeMonth": 1084,
     "timeYear": 895,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-29": 0
+    }
   }
 ]
